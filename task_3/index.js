@@ -1,9 +1,11 @@
-function findAsteroidLocation() {
-  // Implement this function
+const createAsteroidDistanceFunction = require("./zondCoord");
 
-  return;
+
+function findAsteroidLocation(measureDistance) {
+
+  return data;
 }
 
-module.exports = {
-  findAsteroidLocation,
-};
+
+
+module.exports = findAsteroidLocation;
