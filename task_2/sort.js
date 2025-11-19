@@ -6,16 +6,15 @@ function sort(data, condition) {
     for (let j = 0; j < condition.length; j++) {
 
       for (let key in newData[i]) {
-        if (key === condition[j]) {
+        if (key === condition[i]) {
           newData.sort((a,b) => a[key].localeCompare(b[key]))
         }
       }
     }
   }
-
   return newData
 }
 
-
-
-module.exports = sort
+module.exports = {
+  sort
+}
